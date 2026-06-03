@@ -36,7 +36,7 @@ def view_pending_tasks(tasks=tasks):
 
 # Implement calculate_progress function
 def calculate_progress(tasks=tasks):
-    if not tasks:
+    if len(tasks) == 0:
         print("No tasks yet.")
         return 0
     completed = sum(1 for task in tasks if task["completed"])
